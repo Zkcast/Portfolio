@@ -25,7 +25,7 @@ export function Skills() {
         <SectionHeading
           eyebrow="Tools"
           title="Stack & Education"
-          description="Technologies I use day to day, plus Web3 training in progress and completed cybersecurity certification."
+          description="Technologies from production work and formal training, aligned with my current CV."
         />
 
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -68,7 +68,11 @@ export function Skills() {
               >
                 <div className="mb-1 flex items-center justify-between gap-2">
                   <h3 className={`font-mono text-xs tracking-widest uppercase ${styles.label}`}>
-                    {program.status === "certified" ? "Certified" : "In progress"}
+                    {program.status === "certified"
+                      ? "Certified"
+                      : program.status === "completed"
+                        ? "Completed"
+                        : "In progress"}
                   </h3>
                   {program.badge && (
                     <span
@@ -86,16 +90,18 @@ export function Skills() {
                 <p className="mt-3 text-sm leading-relaxed text-ink-muted">
                   {program.description}
                 </p>
-                <ul className="mt-3 flex flex-wrap gap-2">
-                  {program.modules.map((mod) => (
-                    <li
-                      key={mod}
-                      className={`rounded-md border px-2 py-1 text-xs ${styles.module}`}
-                    >
-                      {mod}
-                    </li>
-                  ))}
-                </ul>
+                {program.modules.length > 0 && (
+                  <ul className="mt-3 flex flex-wrap gap-2">
+                    {program.modules.map((mod) => (
+                      <li
+                        key={mod}
+                        className={`rounded-md border px-2 py-1 text-xs ${styles.module}`}
+                      >
+                        {mod}
+                      </li>
+                    ))}
+                  </ul>
+                )}
               </motion.div>
             )
           })}
