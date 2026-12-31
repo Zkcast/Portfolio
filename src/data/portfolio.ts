@@ -1,14 +1,12 @@
 export const personal = {
   name: "Ezequiel Castioni",
   shortName: "Ezequiel",
-  role: "Full Stack JavaScript Developer",
-  focus: "Blockchain & Cybersecurity",
+  role: "Full Stack & AI Engineer",
   location: "Buenos Aires, Argentina",
   email: "castioniezequiel@gmail.com",
   cvPath: "/cv/Ezequiel%20Castioni%20Resume.pdf",
   summary:
-    "Developer with solid experience building end-to-end web applications. Specialized in React and Node.js, with payment and AI integrations. Currently expanding into blockchain smart contracts and cybersecurity.",
-  tagline: "Clean code, products that scale, security in mind.",
+    "Full Stack & AI Engineer with 5+ years of experience building production applications with React, Node.js, and TypeScript. Built UNAI from scratch, an AI-native multi-tenant SaaS with a CRM, production AI agents, and an MCP server, used by 5 paying businesses. Works across PostgreSQL and AWS, collaborates directly with US teams, and uses Cursor and Claude Code daily.",
 }
 
 export const navLinks = [
@@ -34,35 +32,35 @@ export type Project = {
 export const projects: Project[] = [
   {
     id: "unai-platform",
-    title: "Web & CRM SaaS Platform",
-    company: "UNAI · Founder",
-    period: "2025–present",
-    website: "https://unai.com.ar",
+    title: "AI-native Web & CRM SaaS",
+    company: "UNAI · Product Engineer & Co-founder",
+    period: "May 2026–present",
+    website: "https://unai.ar",
     description:
-      "Founder-built all-in-one platform for small businesses to launch their web, sell online, manage appointments, and run a simple CRM — without writing code.",
+      "Multi-tenant SaaS where businesses create websites and run a CRM, bookings, and an online store — each with its own production AI agent and MCP integration.",
     highlights: [
-      "Multi-template storefronts: e-commerce, portfolio, presentational sites, and shift booking",
-      "Multi-tenant architecture with Mercado Pago subscriptions and real-time booking holds via Socket.io",
-      "Full-stack build with React 19, Node.js, Express, and PostgreSQL",
+      "Custom AI harness and agent pipeline per business, plus an MCP server for Claude, Cursor, and ChatGPT",
+      "Multi-tenant data isolation and AI guardrails: permission-scoped tools, secret isolation, and human approval for sensitive actions",
+      "Full stack on Node.js/Express, React/TypeScript, PostgreSQL/Sequelize, Docker, AWS S3, and Route 53",
     ],
-    tags: ["React", "Node.js", "PostgreSQL", "TypeScript", "Mercado Pago", "Socket.io", "Tailwind"],
+    tags: ["React", "TypeScript", "Node.js", "PostgreSQL", "MCP", "AWS", "Docker", "AI agents"],
     featured: true,
     accent: "#4a9b8e",
   },
   {
     id: "velisse-platform",
-    title: "Business Operations Platform",
+    title: "E-commerce & Operations Platform",
     company: "Velisse",
-    period: "2025–present",
+    period: "Oct 2025–present",
     website: "https://www.velisse.com.ar",
     description:
-      "Platform for digitizing business operations and e-commerce workflows: customers, orders, inventory, analytics, and reporting in one place.",
+      "Custom e-commerce and operations platform for an independent client: customers, orders, inventory, analytics, and reporting.",
     highlights: [
-      "Mercado Pago integration for online payments and automated order processing",
-      "MCP server for business insights and AI-assisted operations",
-      "Full-stack modules built with React, Node.js, and PostgreSQL",
+      "MCP server for querying live business insights",
+      "Mercado Pago payments and automated order processing",
+      "Built with React, Node.js, Express, and PostgreSQL",
     ],
-    tags: ["React", "Node.js", "PostgreSQL", "Mercado Pago", "MCP", "Tailwind"],
+    tags: ["React", "Node.js", "PostgreSQL", "Mercado Pago", "MCP"],
     featured: true,
     accent: "#c9a66b",
   },
@@ -70,16 +68,16 @@ export const projects: Project[] = [
     id: "yeslawyer-ai",
     title: "Legal Case AI Summarizer",
     company: "YesLawyer",
-    period: "2025",
+    period: "Jan–Oct 2025",
     website: "https://www.yeslawyer.com",
     description:
-      "Legal platform with automated case summaries and AI-generated insights, integrated into the legal team's workflow.",
+      "US legal tech: OpenAI integration for case summaries, insights, and scoring on Next.js applications with Stripe payments.",
     highlights: [
-      "OpenAI integration for case summaries and scoring",
-      "Stripe payments",
-      "Production deployments and PR reviews",
+      "OpenAI API for legal case summarization and scoring",
+      "Collaboration with a US team on Next.js and Stripe",
+      "Code reviews for junior developers and production deployments",
     ],
-    tags: ["Next.js", "OpenAI", "Stripe", "Tailwind"],
+    tags: ["Next.js", "OpenAI", "Stripe"],
     featured: true,
     accent: "#7a9eb8",
   },
@@ -87,65 +85,50 @@ export const projects: Project[] = [
     id: "juntoz-migration",
     title: "E-commerce Dashboard",
     company: "Juntoz",
-    period: "2023–2025",
+    period: "Dec 2023–Jan 2025",
     website: "https://www.juntoz.com",
     description:
-      "Migration of a legacy e-commerce application to a modern dashboard with better DX and controlled Azure deployments.",
+      "Migration of a legacy e-commerce application to a modern dashboard with React, Next.js, and TypeScript.",
     highlights: [
-      "Full migration to Next.js + TypeScript",
-      "HTML templates for transactional emails",
-      "Multi-environment CI/CD on Azure",
+      "Redux for global user state across multiple stores",
+      "HTML transactional email templates",
+      "Staging and production deployments on Azure",
     ],
-    tags: ["Next.js", "TypeScript", "Azure", "Vite"],
+    tags: ["Next.js", "TypeScript", "Redux", "Azure"],
     featured: true,
     accent: "#6b8f71",
   },
   {
     id: "nextmed-payments",
-    title: "Medical Platform",
+    title: "Healthcare Web & Mobile",
     company: "NextMed",
-    period: "2022–2023",
+    period: "Sep 2022–Dec 2023",
     website: "https://www.nextmed.com",
     description:
-      "Medical platform with payment flows, front-end leadership, and junior team mentoring.",
+      "US healthcare delivery across web and the production React Native app, with scheduled AWS Lambda jobs and payment integrations.",
     highlights: [
-      "Stripe and Seamlesschex integrations",
-      "Code review and mentoring",
-      "Coordination with PMs and stakeholders",
+      "AWS Lambda cron jobs for upcoming appointment notifications",
+      "Stripe and Seamlesschex payments",
+      "Front-end lead: mentoring, code reviews, and stakeholder coordination",
     ],
-    tags: ["Next.js", "Stripe", "React", "Team Lead"],
+    tags: ["Next.js", "React Native", "AWS Lambda", "Stripe"],
     accent: "#b87a7a",
   },
   {
-    id: "redlo-api",
-    title: "Full Stack API",
-    company: "Redlo",
-    period: "2022",
+    id: "digitalia-redlo",
+    title: "Client Full Stack Apps",
+    company: "DIGITALIA / Redlo",
+    period: "2021–2022",
     website: "https://www.redlo.com.pe",
     description:
-      "REST API with authentication, migrations, and UI components aligned to the product design.",
+      "React SPAs and Node.js/Express APIs with authentication, routing, and PostgreSQL migrations for client projects in Scrum teams.",
     highlights: [
-      "Node.js + Express + Sequelize",
-      "Auth, routes, and PostgreSQL migrations",
-      "UI components built from scratch",
+      "Node.js + Express + Sequelize REST APIs",
+      "Authentication, routes, and database migrations",
+      "React front ends built from product designs",
     ],
-    tags: ["Node.js", "Express", "PostgreSQL", "React"],
+    tags: ["React", "Node.js", "Express", "PostgreSQL", "Sequelize"],
     accent: "#9a8f6b",
-  },
-  {
-    id: "freelance-fullstack",
-    title: "End-to-End Apps",
-    company: "Freelance",
-    period: "2021–present",
-    description:
-      "Full stack web applications deployed on Linux VPS with Nginx, DNS, SSL, and third-party API integrations.",
-    highlights: [
-      "React and TypeScript front ends",
-      "Node.js APIs with auth and migrations",
-      "Linux VPS infrastructure and deployments",
-    ],
-    tags: ["React", "TypeScript", "Node.js", "Linux", "Nginx"],
-    accent: "#8a7ab8",
   },
 ]
 
@@ -163,18 +146,29 @@ export type Experience = {
 export const experience: Experience[] = [
   {
     company: "UNAI",
-    role: "Founder",
+    role: "Product Engineer & Co-founder",
     location: "Argentina",
-    website: "https://unai.com.ar",
-    period: "2025 – Present",
+    website: "https://unai.ar",
+    period: "May 2026 – Present",
     current: true,
     bullets: [
-      "Founded and built an all-in-one SaaS for small businesses: websites, e-commerce, appointments, and CRM — without writing code",
-      "Designed a multi-tenant architecture with Mercado Pago subscriptions and real-time booking holds via Socket.io",
-      "Shipped an AI-assisted site builder with native templates and MCP servers for Cursor, ChatGPT, and Claude",
-      "Owned the full stack in production: React 19, Node.js, Express, PostgreSQL, and Linux VPS infrastructure",
+      "Built from scratch and operate an AI-native app: a multi-tenant SaaS where businesses create websites and run a CRM, bookings, and an online store",
+      "Acquired customers in person and through automated Instagram DM outreach; ~20 live demo sites and 5 paying businesses actively use the product",
+      "Developed the full stack with Node.js/Express REST APIs, React/TypeScript, and PostgreSQL/Sequelize, running on Docker with AWS S3 and Route 53",
+      "Built a custom AI harness and agent pipeline giving each business its own AI agent, plus an MCP server to manage the business from Claude, Cursor, or ChatGPT",
+      "Enforced multi-tenant data isolation and AI guardrails (permission-scoped tools, secret isolation, human approval for sensitive actions, usage caps), with AI provider fallbacks and error alerts",
     ],
-    stack: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL", "Tailwind", "Mercado Pago", "Socket.io", "MCP"],
+    stack: [
+      "React",
+      "TypeScript",
+      "Node.js",
+      "Express",
+      "PostgreSQL",
+      "Sequelize",
+      "Docker",
+      "AWS",
+      "MCP",
+    ],
   },
   {
     company: "Velisse",
@@ -184,12 +178,10 @@ export const experience: Experience[] = [
     period: "Oct 2025 – Present",
     current: true,
     bullets: [
-      "Designed and developed a platform for digitizing business operations and e-commerce workflows",
-      "Built customer, order, inventory, analytics, and reporting modules",
-      "Integrated Mercado Pago for online payments and automated order processing",
-      "Implemented an MCP server for business insights",
+      "For an independent client, built and maintain a custom e-commerce and operations platform (customers, orders, inventory, analytics, reporting) with React, Node.js, Express, and PostgreSQL",
+      "Built an MCP server for querying live business insights, integrated Mercado Pago payments, and automated order processing",
     ],
-    stack: ["React", "Node.js", "Express", "PostgreSQL", "Tailwind", "MCP", "Linux", "VPS"],
+    stack: ["React", "Node.js", "Express", "PostgreSQL", "Mercado Pago", "MCP"],
   },
   {
     company: "YesLawyer",
@@ -198,13 +190,10 @@ export const experience: Experience[] = [
     website: "https://www.yeslawyer.com",
     period: "Jan 2025 – Oct 2025",
     bullets: [
-      "Developed web applications with Next.js",
-      "Integrated payment platform (Stripe)",
-      "Reviewed and corrected PRs from junior developers",
-      "Managed production deployments and updates",
-      "Integrated OpenAI for legal case summaries and insights",
+      "Integrated the OpenAI API to summarize legal cases and generate case insights and scoring",
+      "Worked with a US team on Next.js apps and Stripe payments; reviewed junior developers' code and ran deployments",
     ],
-    stack: ["Next.js", "Tailwind", "Stripe", "OpenAI", "GitHub"],
+    stack: ["Next.js", "Stripe", "OpenAI", "GitHub"],
   },
   {
     company: "Juntoz",
@@ -213,11 +202,10 @@ export const experience: Experience[] = [
     website: "https://www.juntoz.com",
     period: "Dec 2023 – Jan 2025",
     bullets: [
-      "Migrated legacy e-commerce to a modern dashboard with Next.js and TypeScript",
-      "HTML templates for transactional emails",
-      "Version control and multi-environment deployments on Azure",
+      "Migrated a legacy e-commerce application to a modern dashboard with React, Next.js, and TypeScript, using Redux for global user state and data across multiple stores",
+      "Built HTML transactional email templates and managed version control and deployments across staging and production on Azure",
     ],
-    stack: ["Next.js", "TypeScript", "Bootstrap", "Vite", "Azure"],
+    stack: ["React", "Next.js", "TypeScript", "Redux", "Azure"],
   },
   {
     company: "NextMed",
@@ -226,37 +214,22 @@ export const experience: Experience[] = [
     website: "https://www.nextmed.com",
     period: "Sep 2022 – Dec 2023",
     bullets: [
-      "Led front-end development and payment integrations",
-      "Integrated Stripe and Seamlesschex",
-      "Mentored junior developers and performed code reviews",
-      "Translated stakeholder requirements into functional features",
+      "Worked with AWS Lambda functions used as scheduled cron jobs to check upcoming client events, such as medical appointments, and send notifications",
+      "Led front-end delivery for a US healthcare team across web and the production React Native app, including Stripe and Seamlesschex payments",
+      "Translated stakeholder requirements into features, coordinated priorities with product managers, and mentored junior developers through code reviews",
     ],
-    stack: ["Next.js", "Tailwind", "Stripe", "Seamlesschex", "GitHub"],
+    stack: ["Next.js", "React Native", "AWS Lambda", "Stripe", "Seamlesschex", "GitHub"],
   },
   {
-    company: "Redlo",
+    company: "DIGITALIA / Redlo",
     role: "Full Stack Developer",
     location: "Peru",
     website: "https://www.redlo.com.pe",
-    period: "Mar 2022 – Oct 2022",
+    period: "2021 – 2022",
     bullets: [
-      "Developed front-end features and UI components",
-      "Built back-end APIs with Node.js and Express",
-      "Handled authentication, routes, and database migrations",
+      "Built React SPAs and Node.js/Express/Sequelize REST APIs with authentication, routing, and PostgreSQL migrations across client projects in Scrum teams",
     ],
     stack: ["React", "Node.js", "Express", "Sequelize", "PostgreSQL"],
-  },
-  {
-    company: "Personal & Freelance Projects",
-    role: "Full Stack Development",
-    location: "Remote",
-    period: "Feb 2021 – Present",
-    bullets: [
-      "Developed and deployed full-stack web applications",
-      "Managed Linux VPS infrastructure: Nginx, DNS, SSL",
-      "Third-party API integrations including OpenAI",
-    ],
-    stack: ["React", "TypeScript", "Node.js", "Express", "PostgreSQL"],
   },
   {
     company: "Tarquini Revestimientos",
@@ -264,49 +237,61 @@ export const experience: Experience[] = [
     location: "Argentina",
     period: "Sep 2017 – Jan 2019",
     bullets: [
-      "Maintenance of computers, printers, and local networks",
-      "Hardware/software configuration and security camera installation",
+      "Maintained hardware, networks, workstations, and security cameras; provided technical support",
     ],
     stack: ["Networking", "Hardware", "Windows"],
-  },
-  {
-    company: "Ezmifi Computación",
-    role: "IT Systems & Networks Technician & Co-Owner",
-    location: "Argentina",
-    period: "Dec 2014 – Sep 2017",
-    bullets: [
-      "Provided technical support and customer service in a family-owned computer repair and sales business",
-      "Installed, repaired, and maintained hardware and software; performed stock management, home service visits, and daily monitoring of operations",
-      "Managed Windows and Linux networks for private clients and small companies (up to 50 workstations)",
-    ],
-    stack: ["Linux", "Windows", "Networking", "Hardware"],
   },
 ]
 
 export const skillGroups = [
   {
     label: "Front-End",
-    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "Bootstrap", "Vite"],
+    skills: [
+      "React (Hooks, Redux)",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "HTML/CSS",
+      "Tailwind CSS",
+      "React Native",
+    ],
   },
   {
-    label: "Back-End",
-    skills: ["Node.js", "Express", "Sequelize", "PostgreSQL", "REST APIs", "MCP"],
+    label: "Back-End & Data",
+    skills: [
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "PostgreSQL",
+      "Sequelize",
+      "SQL",
+      "Socket.io",
+      "Stripe",
+      "Mercado Pago",
+    ],
   },
   {
-    label: "Blockchain & Web3",
-    skills: ["Solidity", "Ethereum", "ERC-20", "ERC-721", "DeFi", "Foundry", "Chainlink"],
+    label: "AI & Agents",
+    skills: [
+      "OpenAI",
+      "Claude",
+      "xAI Grok",
+      "AI agents & pipelines",
+      "MCP servers",
+      "AI guardrails",
+      "Cursor & Claude Code",
+    ],
   },
   {
-    label: "DevOps & Cloud",
-    skills: ["Azure", "Linux VPS", "Nginx", "DNS", "SSL", "GitHub"],
-  },
-  {
-    label: "Integrations",
-    skills: ["Stripe", "Mercado Pago", "OpenAI API", "Seamlesschex"],
-  },
-  {
-    label: "Security",
-    skills: ["Cybersecurity", "Smart contract auditing", "Networking", "Defensive hacking"],
+    label: "Cloud & Security",
+    skills: [
+      "AWS (Lambda, S3, Route 53)",
+      "Docker",
+      "Linux VPS",
+      "GitHub",
+      "Multi-tenant isolation",
+      "Data privacy",
+    ],
   },
 ]
 
@@ -315,7 +300,7 @@ export type Education = {
   program: string
   location: string
   period: string
-  status: "in-progress" | "certified"
+  status: "in-progress" | "certified" | "completed"
   badge?: string
   description: string
   modules: string[]
@@ -324,38 +309,24 @@ export type Education = {
 
 export const educationPrograms: Education[] = [
   {
-    institution: "Blockchain Accelerator",
-    program: "Smart Contract Development & Security",
-    location: "Spain",
-    period: "May 2026 – Present",
-    status: "in-progress",
-    badge: "Web3",
-    description:
-      "Solidity and Ethereum smart contract development with a focus on DeFi protocols, security auditing, and Web3 integrations.",
-    modules: [
-      "Solidity & Ethereum",
-      "DeFi protocols",
-      "Smart contract security",
-      "ERC-20 & ERC-721",
-      "Foundry & Chainlink",
-    ],
-    variant: "violet",
-  },
-  {
     institution: "Ekoparty Hackademy",
     program: "Fundamentals of Hacking & Defense",
     location: "Argentina",
     period: "Aug 2025 – Dec 2026",
     status: "certified",
     badge: "160 hours",
-    description:
-      "Seven-module, 160-hour program in offensive and defensive cybersecurity, with hands-on labs and real-world scenarios. Completed with certification in December 2026.",
-    modules: [
-      "Hacking fundamentals",
-      "Network security",
-      "Defensive strategies",
-      "Hands-on labs",
-    ],
+    description: "Certified, 160 hours.",
+    modules: [],
     variant: "sage",
+  },
+  {
+    institution: "Henry Bootcamp",
+    program: "Full Stack Web Development",
+    location: "Argentina",
+    period: "2021",
+    status: "completed",
+    description: "JavaScript, React, Node.js, and PostgreSQL.",
+    modules: ["JavaScript", "React", "Node.js", "PostgreSQL"],
+    variant: "violet",
   },
 ]

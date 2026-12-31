@@ -1,5 +1,5 @@
 import { motion } from "framer-motion"
-import { Blocks, Download, Mail, MapPin, Shield } from "lucide-react"
+import { Bot, Download, Mail, MapPin, Shield } from "lucide-react"
 import { personal } from "../data/portfolio"
 
 export function Hero() {
@@ -17,12 +17,12 @@ export function Hero() {
           transition={{ delay: 0.15, duration: 0.5 }}
         >
           <span className="inline-flex items-center gap-2 rounded-full border border-violet-400/25 bg-violet-400/10 px-3 py-1.5">
-            <Blocks size={13} className="text-violet-300" />
-            <span className="font-mono text-xs text-violet-300">Blockchain & Smart Contracts</span>
+            <Bot size={13} className="text-violet-300" />
+            <span className="font-mono text-xs text-violet-300">AI agents & MCP</span>
           </span>
           <span className="inline-flex items-center gap-2 rounded-full border border-sage/25 bg-sage-dim px-3 py-1.5">
             <Shield size={13} className="text-sage" />
-            <span className="font-mono text-xs text-sage">Cybersecurity training</span>
+            <span className="font-mono text-xs text-sage">Ekoparty certified</span>
           </span>
         </motion.div>
 
@@ -53,18 +53,7 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.4, duration: 0.5 }}
           >
-            {personal.role}
-            <span className="text-ink-faint"> · </span>
-            <span className="text-accent">{personal.focus}</span>
-          </motion.p>
-
-          <motion.p
-            className="mt-3 max-w-xl text-base text-ink-muted"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.45 }}
-          >
-            {personal.tagline}
+            <span className="text-accent">{personal.role}</span>
           </motion.p>
 
           <motion.p

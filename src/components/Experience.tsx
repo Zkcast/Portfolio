@@ -11,7 +11,7 @@ export function Experience() {
         <SectionHeading
           eyebrow="Career path"
           title="Experience"
-          description="From IT technician to founder, building across SaaS, fintech, legal tech, e-commerce, and business operations."
+          description="From IT technician to AI-native SaaS co-founder, building across legal tech, e-commerce, healthcare, and business operations."
         />
 
         <div className="relative">
