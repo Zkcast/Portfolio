@@ -25,7 +25,7 @@ export function Skills() {
         <SectionHeading
           eyebrow="Tools"
           title="Stack & Education"
-          description="Technologies I use day to day, plus what I'm actively learning in Web3 and security."
+          description="Technologies I use day to day, plus Web3 training in progress and completed cybersecurity certification."
         />
 
         <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -68,7 +68,7 @@ export function Skills() {
               >
                 <div className="mb-1 flex items-center justify-between gap-2">
                   <h3 className={`font-mono text-xs tracking-widest uppercase ${styles.label}`}>
-                    In progress
+                    {program.status === "certified" ? "Certified" : "In progress"}
                   </h3>
                   {program.badge && (
                     <span
