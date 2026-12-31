@@ -315,6 +315,7 @@ export type Education = {
   program: string
   location: string
   period: string
+  status: "in-progress" | "certified"
   badge?: string
   description: string
   modules: string[]
@@ -327,6 +328,7 @@ export const educationPrograms: Education[] = [
     program: "Smart Contract Development & Security",
     location: "Spain",
     period: "May 2026 – Present",
+    status: "in-progress",
     badge: "Web3",
     description:
       "Solidity and Ethereum smart contract development with a focus on DeFi protocols, security auditing, and Web3 integrations.",
@@ -341,12 +343,13 @@ export const educationPrograms: Education[] = [
   },
   {
     institution: "Ekoparty Hackademy",
-    program: "Fundamentals of Hacking and Defense",
+    program: "Fundamentals of Hacking & Defense",
     location: "Argentina",
-    period: "Aug 2025 – Present",
+    period: "Aug 2025 – Dec 2026",
+    status: "certified",
     badge: "160 hours",
     description:
-      "Seven-module program in offensive and defensive cybersecurity, with hands-on labs and real-world scenarios.",
+      "Seven-module, 160-hour program in offensive and defensive cybersecurity, with hands-on labs and real-world scenarios. Completed with certification in December 2026.",
     modules: [
       "Hacking fundamentals",
       "Network security",
